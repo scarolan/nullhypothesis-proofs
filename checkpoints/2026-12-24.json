@@ -1,0 +1,12 @@
+{
+  "timestamp": "2026-12-24T12:00:06.124686+00:00",
+  "fingerprint_version": "v1.1.21",
+  "fingerprint_checksum": "65e69bcd76a2f55c0dfe63a88a35e856b95a94f41fa22343a6ed2de33ea59900",
+  "predictions_checksum": "86fa1fcfea3c3bedecbd2642c85c1e25cd347a9cae80439e71cfe0d8ff13e3b3",
+  "pmc_findings_checksum": "6690f77694b3e279e429969f4ed50921c4b7d46c39cc502696616ed74a209507",
+  "stats": {
+    "total_predictions": 27239,
+    "watching": 915,
+    "retracted": 490
+  }
+}
